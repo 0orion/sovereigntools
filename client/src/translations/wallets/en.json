@@ -71,6 +71,10 @@
     "Zeus": {
       "name": "Zeus",
       "description": "A powerful, open-source, self-custodial Bitcoin wallet for managing remote nodes or its embedded node, feature-rich for advanced users."
+    },
+    "Valet": {
+      "name": "Valet",
+      "description": "An open-source, non-custodial Bitcoin & Lightning wallet for Android, forked from Simple Bitcoin Wallet (SBW) and powered by IMMORTAN. It runs a full Lightning node with client-side routing and adds private, custodial Fiat Channels pegged to USD or EUR (\"stable sats\")."
     }
   }
 }

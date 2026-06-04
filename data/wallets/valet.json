@@ -1,0 +1,108 @@
+{
+  "name": "Valet",
+  "website": "https://valet.finance",
+  "description": "An open-source, non-custodial Bitcoin & Lightning wallet for Android, forked from Simple Bitcoin Wallet (SBW) and powered by IMMORTAN. It runs a full Lightning node with client-side routing and adds private, custodial Fiat Channels pegged to USD or EUR (\"stable sats\").",
+  "type": "lightning",
+  "logo": "valet",
+  "order": 19,
+  "features": {
+    "platform": [
+      "android"
+    ],
+    "openSource": "yes",
+    "availability": {
+      "value": "custom",
+      "customText": "Standard"
+    },
+    "custodialStatus": {
+      "value": "custom",
+      "customText": "Hybrid: Non-custodial + Custodial Fiat Channels"
+    },
+    "noKyc": "yes",
+    "transactionLimits": {
+      "value": "custom",
+      "customText": "No (Fiat: host-set capacity)"
+    },
+    "transactionFees": {
+      "value": "custom",
+      "customText": "No app fee (Fiat: host rate/spread)"
+    },
+    "backupOptions": {
+      "value": "custom",
+      "customText": "Seed Phrase + Backup File"
+    },
+    "peerBackupOptions": {
+      "value": "custom",
+      "customText": "User-managed local backup"
+    },
+    "bolt11Support": "yes",
+    "bolt12Support": "no",
+    "bolt12HrnSupport": "no",
+    "lnurlPay": "yes",
+    "lightningAddressSupport": {
+      "value": "custom",
+      "customText": "Send only"
+    },
+    "lnurlWithdraw": "yes",
+    "noAmountInvoices": "no",
+    "customInvoiceMetadata": "no",
+    "invoiceExpiryControl": "no",
+    "receiveOnChain": "yes",
+    "bitcoinAddressType": {
+      "value": "custom",
+      "customText": "P2WPKH (+ legacy/nested)"
+    },
+    "sendOnChain": "yes",
+    "taprootTransactions": "no",
+    "nodeType": {
+      "value": "custom",
+      "customText": "Electrum"
+    },
+    "submarineSwaps": "no",
+    "otherNetworks": "no",
+    "implementation": {
+      "value": "custom",
+      "customText": "IMMORTAN (standalone mobile LN library)"
+    },
+    "lspIntegration": {
+      "value": "custom",
+      "customText": "Normal: none; Fiat: via host"
+    },
+    "channelManagement": {
+      "value": "custom",
+      "customText": "Normal: user (Scan/Buy); Fiat: request from host"
+    },
+    "zeroConfChannels": {
+      "value": "custom",
+      "customText": "No (Fiat channels open instantly)"
+    },
+    "clientSideRouting": "yes",
+    "watchtowerIntegration": {
+      "value": "custom",
+      "customText": "Local only (built-in, no external)"
+    },
+    "mppSupport": "yes",
+    "maxRoutingFee": "no",
+    "purchaseInbound": {
+      "value": "custom",
+      "customText": "Yes (LNBig / Bitrefill)"
+    },
+    "splicingSupport": "no",
+    "routingNode": "no",
+    "nostrWalletConnect": "no",
+    "blindRouting": "no",
+    "scidAlias": "no",
+    "simpleTaprootChannels": "no",
+    "torSupport": "yes",
+    "testnetSupport": {
+      "value": "custom",
+      "customText": "Yes (separate build)"
+    },
+    "developerApis": {
+      "value": "custom",
+      "customText": "No (separate: Immortan, Cliche)"
+    }
+  },
+  "availability": "Standard",
+  "category": "Hybrid (LN Node)"
+}

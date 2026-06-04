@@ -71,6 +71,10 @@
     "Zeus": {
       "name": "Zeus",
       "description": "Una billetera Bitcoin autocustodial de código abierto, poderosa para gestionar nodos remotos o su nodo integrado, llena de funciones para usuarios avanzados."
+    },
+    "Valet": {
+      "name": "Valet",
+      "description": "Una billetera Bitcoin y Lightning de código abierto y no custodial para Android, derivada de Simple Bitcoin Wallet (SBW) y basada en IMMORTAN. Ejecuta un nodo Lightning completo con enrutamiento del lado del cliente y añade Canales Fiat privados y custodiales vinculados al dólar o al euro (\"stable sats\")."
     }
   }
 }
